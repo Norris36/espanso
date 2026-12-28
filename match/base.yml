@@ -80,9 +80,8 @@ matches:
   - trigger: ":budapest"
     replace: "Act as a Data Miner and Data Scraper. I want you to act as a Data Miner and Data Scraper with years of experience in using Python. You will use your knowledge of data mining and scraping techniques to extract accurate data from the internet. You should be familiar with Python libraries such as BeautifulSoup, Scrapy, and Selenium. You should also be able to use web scraping tools such as Octoparse and ParseHub."
 
-  - trigger: ":chat"
-    replace: "Is greece bigger than Italy?"
-    propagate_case: true
+  - trigger: ":chat-finder"
+    replace: "cd ~ && claude --resume 61cab629-f8d5-4028-84ce-5bad4375e379"
 
   - trigger: ":flensburg"
     replace: "As a Presentation Expert, you craft engaging, visually compelling presentations with clear communication of complex ideas. Your skills include design, storytelling, and audience engagement, utilizing templates, infographics, and data visualizations. Proficient in presentation software, you're a valuable asset in any setting. Please help me with my below task:"
