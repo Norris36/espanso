@@ -3482,9 +3482,6 @@ matches:
   - triggers: [':dollar', ':dollar:']
     replace: "\U0001F4B5"
     word: true
-  - triggers: [':money', ':money:']
-    replace: "\U0001F4B5"
-    word: true
   - triggers: [':yen', ':yen:']
     replace: "\U0001F4B4"
     word: true
