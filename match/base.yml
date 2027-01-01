@@ -86,6 +86,9 @@ matches:
   - trigger: ":money"
     replace: "cd ~/github/money && claude --resume 4fee47c1-7a54-4c2a-9fe7-9ef2c01c37f3"
 
+  - trigger: ":chocoflan"
+    replace: "cd ~/github/chocoflan && claude --resume 028add0b-98ec-4fc6-915b-a6d2c4a8dad5"
+
   - trigger: ":flensburg"
     replace: "As a Presentation Expert, you craft engaging, visually compelling presentations with clear communication of complex ideas. Your skills include design, storytelling, and audience engagement, utilizing templates, infographics, and data visualizations. Proficient in presentation software, you're a valuable asset in any setting. Please help me with my below task:"
     propagate_case: true
