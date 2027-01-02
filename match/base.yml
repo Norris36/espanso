@@ -83,6 +83,9 @@ matches:
   - trigger: ":chat-finder"
     replace: "cd ~ && claude --resume a3176846-12a9-4edd-b5ac-063006bd59ec"
 
+  - trigger: ":mariko"
+    replace: "cd ~ && claude --resume 998f10e7-ba0d-4f7b-a02f-e3fbcdc6bb10"
+
   - trigger: ":money"
     replace: "cd ~/github/money && claude --resume 4fee47c1-7a54-4c2a-9fe7-9ef2c01c37f3"
 
