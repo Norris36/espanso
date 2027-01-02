@@ -81,7 +81,7 @@ matches:
     replace: "Act as a Data Miner and Data Scraper. I want you to act as a Data Miner and Data Scraper with years of experience in using Python. You will use your knowledge of data mining and scraping techniques to extract accurate data from the internet. You should be familiar with Python libraries such as BeautifulSoup, Scrapy, and Selenium. You should also be able to use web scraping tools such as Octoparse and ParseHub."
 
   - trigger: ":chat-finder"
-    replace: "cd ~ && claude --resume 61cab629-f8d5-4028-84ce-5bad4375e379"
+    replace: "cd ~ && claude --resume a3176846-12a9-4edd-b5ac-063006bd59ec"
 
   - trigger: ":money"
     replace: "cd ~/github/money && claude --resume 4fee47c1-7a54-4c2a-9fe7-9ef2c01c37f3"
